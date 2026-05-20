@@ -26,3 +26,8 @@ dist-ssr
 .env
 
 /uploads
+
+# 백엔드 서버 폴더 내의 node_modules 및 업로드 이미지 제외
+tikle-server/node_modules/
+tikle-server/uploads/
+**/node_modules/
