@@ -1,0 +1,100 @@
+/* src/components/AuthForm.module.css */
+.container {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  border: 1px solid #f1f3f5;
+  max-width: 360px;
+  width: 100%;
+  font-family:
+    "Pretendard",
+    -apple-system,
+    sans-serif;
+  margin: 0 auto; /* 중앙 정렬 보정 */
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.icon {
+  font-size: 32px;
+}
+
+.title {
+  margin: 10px 0 6px 0;
+  font-size: 20px;
+  font-weight: 800;
+  color: #2b2d42;
+}
+
+.subtitle {
+  margin: 0;
+  font-size: 13px;
+  color: #868e96;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #495057;
+}
+
+.input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #dee2e6;
+  font-size: 14px;
+  outline: none;
+}
+
+.submitButton {
+  padding: 14px;
+  background: #4bab72;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 14px;
+  margin-top: 8px;
+  box-shadow: 0 4px 12px rgba(75, 171, 114, 0.2);
+}
+
+.errorMessage {
+  color: #fa5252;
+  font-size: 13px;
+  text-align: center;
+  margin-top: 12px;
+  fontweight: 600;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid #f1f3f5;
+  padding-top: 16px;
+}
+
+.toggleButton {
+  background: none;
+  border: none;
+  color: #4bab72;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+}

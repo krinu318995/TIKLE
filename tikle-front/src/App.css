@@ -1,0 +1,67 @@
+/* src/App.css */
+
+/* 🚀 범인이었던 index.css의 #root 제약조건을 무력화하여 좌우 100% 레이아웃을 강제합니다. */
+html body #root {
+  width: 100vw !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: block !important; /* 내부 그리드 간섭 차단 */
+}
+
+/* 🌍 유령 여백을 타파하기 위한 최상위 절대 좌표 배치 Wrapper */
+.workspaceWrapper {
+  background: #f8f9fa;
+  min-height: 100vh;
+  width: 100vw;
+  margin: 0;
+  padding: 24px;
+  box-sizing: border-box;
+  position: absolute; /* 원본의 절대 좌표 정렬 유지 */
+  left: 0;
+  top: 0;
+}
+
+.mainContainer {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+}
+
+/* 🌿 상단 헤더 정렬 구역 */
+.headerZone {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.logoZone {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logoTitle {
+  font-size: 22px;
+  font-weight: 800;
+  color: #2b2d42;
+  margin: 0;
+}
+
+.logoutBtn {
+  background: #fff;
+  color: #fa5252;
+  border: 1px solid #ffe3e3;
+  padding: 8px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* 🎯 칸반보드와 우측 피드를 분할하는 그리드 시스템 */
+.contentLayoutGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 24px;
+  width: 100%;
+}
